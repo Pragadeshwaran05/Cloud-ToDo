@@ -1,0 +1,604 @@
+/* ===========================
+   Google Font
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+}
+
+/* ===========================
+   Layout
+=========================== */
+
+.wrapper{
+    display:flex;
+    min-height:100vh;
+}
+
+/* ===========================
+   Sidebar
+=========================== */
+
+.sidebar{
+    width:270px;
+    background:linear-gradient(180deg,#2563eb,#4f46e5,#7c3aed);
+    color:white;
+    padding:30px 20px;
+    position:fixed;
+    height:100%;
+    box-shadow:none;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    margin-bottom:45px;
+}
+
+.logo i{
+    margin-right:10px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    padding:16px 20px;
+    border-radius:12px;
+    margin-bottom:12px;
+    cursor:pointer;
+    transition:.3s;
+    font-size:17px;
+}
+
+.sidebar ul li i{
+    margin-right:12px;
+}
+
+.sidebar ul li:hover,
+.sidebar ul li.active{
+    background:rgba(255,255,255,.18);
+}
+
+/* ===========================
+   Main Content
+=========================== */
+
+.main{
+    margin-left:270px;
+    width:calc(100% - 270px);
+    padding:35px;
+}
+
+/* ===========================
+   Top Bar
+=========================== */
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:35px;
+}
+
+.topbar h2{
+    font-weight:700;
+}
+
+.topbar p{
+    color:#6b7280;
+}
+
+.top-right{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.top-right input{
+    width:260px;
+    padding:12px 20px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.top-right input:focus{
+    outline:none;
+}
+
+.notify{
+    font-size:25px;
+    color:#2563eb;
+    cursor:pointer;
+}
+
+.profile{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    border:3px solid #2563eb;
+}
+
+/* ===========================
+   Cards
+=========================== */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+    margin-bottom:35px;
+}
+
+.card{
+    background:linear-gradient(135deg,#2563eb,#4f46e5);
+    color:white;
+    padding:30px;
+    border:none;
+    border-radius:20px;
+    box-shadow:0 15px 30px rgba(37,99,235,.25);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card.green{
+    background:linear-gradient(135deg,#16a34a,#22c55e);
+}
+
+.card.orange{
+    background:linear-gradient(135deg,#f97316,#f59e0b);
+}
+
+.card.purple{
+    background:linear-gradient(135deg,#7c3aed,#9333ea);
+}
+
+.card i{
+    font-size:40px;
+}
+
+.card h2{
+    margin-top:20px;
+    font-size:36px;
+    font-weight:700;
+}
+
+.card p{
+    margin-top:5px;
+}
+
+/* ===========================
+   Content
+=========================== */
+
+.content{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:25px;
+}
+
+/* ===========================
+   Task Box
+=========================== */
+
+.task-box,
+.progress-box{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.header h4{
+    font-weight:700;
+}
+
+.table{
+    margin-top:10px;
+}
+
+.table th{
+    color:#2563eb;
+}
+
+.table td{
+    vertical-align:middle;
+}
+
+/* ===========================
+   Progress
+=========================== */
+
+.progress-box{
+    text-align:center;
+}
+
+.progress-box h1{
+    font-size:60px;
+    color:#2563eb;
+    margin:20px 0;
+}
+
+.progress{
+    height:14px;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress-bar{
+
+    border-radius:20px;
+    width:var(--progress-width);
+
+}
+.progress-box p{
+    margin-top:20px;
+    color:#6b7280;
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.btn-primary{
+    border:none;
+    border-radius:30px;
+    padding:10px 25px;
+    background:linear-gradient(135deg,#2563eb,#4f46e5);
+}
+
+.btn-primary:hover{
+    background:linear-gradient(135deg,#1d4ed8,#4338ca);
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:1200px){
+
+.cards{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.content{
+    grid-template-columns:1fr;
+}
+
+}
+
+@media(max-width:768px){
+
+.sidebar{
+    width:80px;
+    padding:20px 10px;
+}
+
+.logo span{
+    display:none;
+}
+
+.sidebar ul li{
+    text-align:center;
+}
+
+.sidebar ul li i{
+    margin:0;
+    font-size:22px;
+}
+
+.sidebar ul li{
+    font-size:0;
+}
+
+.main{
+    margin-left:80px;
+    width:calc(100% - 80px);
+    padding:20px;
+}
+.main{
+
+    flex:1;
+
+    min-height:100vh;
+
+    background:#f4f7fc;
+
+    box-shadow:none;
+
+    border-radius:0;
+
+}
+.cards{
+    grid-template-columns:1fr;
+}
+
+.topbar{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:20px;
+}
+
+.top-right{
+    width:100%;
+}
+
+.top-right input{
+    width:100%;
+}
+
+}
+.action-buttons{
+
+    display:flex;
+    gap:10px;
+    align-items:center;
+
+}
+
+
+
+.action-btn{
+
+    width:34px;
+    height:34px;
+
+    border-radius:10px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-decoration:none;
+
+    font-size:16px;
+
+    transition:0.3s;
+
+}
+
+
+
+/* Complete */
+
+.complete{
+
+    background:#dcfce7;
+    color:#16a34a;
+
+}
+
+
+.complete:hover{
+
+    background:#16a34a;
+    color:white;
+
+}
+
+
+
+/* Edit */
+
+.edit{
+
+    background:#dbeafe;
+    color:#2563eb;
+
+}
+
+
+.edit:hover{
+
+    background:#2563eb;
+    color:white;
+
+}
+
+
+
+/* Delete */
+
+.delete{
+
+    background:#fee2e2;
+    color:#dc2626;
+
+}
+
+
+.delete:hover{
+
+    background:#dc2626;
+    color:white;
+
+}
+.task-actions{
+
+    display:flex;
+    gap:10px;
+    align-items:center;
+
+}
+
+
+.task-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:6px;
+
+    padding:7px 12px;
+
+    border-radius:20px;
+
+    text-decoration:none;
+
+    font-size:13px;
+
+    font-weight:500;
+
+    transition:0.3s;
+
+    border:1px solid #e5e7eb;
+
+    background:white;
+
+}
+
+
+
+/* Complete */
+
+.task-btn.complete{
+
+    color:#16a34a;
+
+}
+
+
+.task-btn.complete:hover{
+
+    background:#16a34a;
+
+    color:white;
+
+}
+
+
+
+
+/* Edit */
+
+.task-btn.edit{
+
+    color:#2563eb;
+
+}
+
+
+.task-btn.edit:hover{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+
+
+
+
+/* Delete */
+
+.task-btn.delete{
+
+    color:#dc2626;
+
+}
+
+
+.task-btn.delete:hover{
+
+    background:#dc2626;
+
+    color:white;
+
+}
+/* Sidebar Links */
+
+.sidebar ul li a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    color:white;
+
+    text-decoration:none;
+
+    width:100%;
+
+}
+
+
+/* Remove bootstrap/browser link color */
+
+.sidebar ul li a:hover{
+
+    color:white;
+
+}
+
+
+/* Sidebar list */
+
+.sidebar ul li{
+
+    list-style:none;
+
+    margin:15px 0;
+
+    padding:15px 20px;
+
+    border-radius:12px;
+
+    transition:0.3s;
+
+}
+
+
+
+/* Icon size */
+
+.sidebar ul li i{
+
+    font-size:18px;
+
+}
+
+
+
+/* Hover effect */
+
+.sidebar ul li:hover{
+
+    background:rgba(255,255,255,0.15);
+
+}
+
+
+
+/* Active dashboard */
+
+.sidebar ul li.active{
+
+    background:rgba(255,255,255,0.25);
+
+}

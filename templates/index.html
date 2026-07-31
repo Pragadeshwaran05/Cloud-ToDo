@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud To-Do</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+   <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar navbar-expand-lg">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-check2-circle"></i>
+                Cloud To-Do
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="menu">
+
+                <ul class="navbar-nav">
+
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+
+                    <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+
+                    <li class="nav-item"><a class="nav-link" href="/login">Login</a></li>
+
+                    <li class="nav-item ms-3">
+                        <a href="/register" class="btn btn-primary rounded-pill px-4">
+                            Register
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- Hero -->
+
+    <section class="hero">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-6">
+
+                    <h1>Manage Every Task.<br>Achieve Every Goal.</h1>
+
+                    <p>
+                        Organize your work, studies and personal life
+                        with a secure cloud-based task manager.
+                    </p>
+
+                    <a href="/register" class="btn-main">Get Started</a>
+
+                    <a href="/login" class="btn-light2">Login</a>
+
+                </div>
+
+                <div class="col-lg-6">
+
+                    <div class="dashboard">
+
+                        <h4>Today's Tasks</h4>
+
+                        <div class="task">
+                            <span>✔ Complete Assignment</span>
+                            <span>Done</span>
+                        </div>
+
+                        <div class="task">
+                            <span>○ Buy Groceries</span>
+                            <span>Pending</span>
+                        </div>
+
+                        <div class="task">
+                            <span>✔ Team Meeting</span>
+                            <span>Done</span>
+                        </div>
+
+                        <h6 class="mt-4">Progress</h6>
+
+                        <div class="progress">
+
+                            <div class="progress-bar bg-success" style="width:75%"></div>
+
+                        </div>
+
+                        <h5 class="mt-3 text-primary">
+                            75% Completed
+                        </h5>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Statistics -->
+
+    <section class="stats">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+
+                    <div class="stat-card">
+
+                        <h2>15K+</h2>
+
+                        <p>Registered Users</p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <div class="stat-card">
+
+                        <h2>120K+</h2>
+
+                        <p>Tasks Managed</p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <div class="stat-card">
+
+                        <h2>99.9%</h2>
+
+                        <p>Cloud Availability</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Features -->
+
+    <section id="features">
+
+        <div class="container">
+
+            <h2 class="title">Powerful Features</h2>
+
+            <div class="row g-4">
+
+                <div class="col-lg-4">
+
+                    <div class="feature">
+
+                        <i class="bi bi-check2-square"></i>
+
+                        <h4>Create Tasks</h4>
+
+                        <p>Create unlimited tasks with ease.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-4">
+
+                    <div class="feature">
+
+                        <i class="bi bi-calendar-event"></i>
+
+                        <h4>Due Dates</h4>
+
+                        <p>Stay on schedule with reminders.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-4">
+
+                    <div class="feature">
+
+                        <i class="bi bi-cloud-check"></i>
+
+                        <h4>Cloud Sync</h4>
+
+                        <p>Access your tasks from anywhere.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-4">
+
+                    <div class="feature">
+
+                        <i class="bi bi-flag"></i>
+
+                        <h4>Priority Levels</h4>
+
+                        <p>High, Medium and Low priorities.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-4">
+
+                    <div class="feature">
+
+                        <i class="bi bi-bar-chart-line"></i>
+
+                        <h4>Analytics</h4>
+
+                        <p>Track your productivity easily.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-4">
+
+                    <div class="feature">
+
+                        <i class="bi bi-shield-lock"></i>
+
+                        <h4>Secure Login</h4>
+
+                        <p>Your data is always protected.</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CTA -->
+
+    <section>
+
+        <div class="container">
+
+            <div class="cta">
+
+                <h2>Start Organizing Today</h2>
+
+                <p class="mt-3">
+                    Create your free account and manage your tasks smarter.
+                </p>
+
+                <a href="/register" class="btn btn-light btn-lg rounded-pill mt-3">
+                    Create Free Account
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h4>Cloud To-Do</h4>
+
+        <p>© 2026 Cloud To-Do. All Rights Reserved.</p>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Database files
+cloudtodo.db
+
+# Secret files
+.env
+
+# VS Code settings
+.vscode/
